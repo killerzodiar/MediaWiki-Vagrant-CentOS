@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+#Añado texto de ejemplo para pr
 echo “INSTALANDO LAMP EN CENTOS 7”
 echo
 echo “INSTALANDO APACHE WEB SERVER”
